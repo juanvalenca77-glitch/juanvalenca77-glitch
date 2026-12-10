@@ -2,9 +2,9 @@
 
 # 👋 Olá, eu sou o Juan (Juanxy)!
 
-**Desenvolvedor em evolução • Criador de conteúdo • Entusiasta de tecnologia**
+### 💻 Desenvolvedor | 🎥 Criador de conteúdo | 🚀 Entusiasta de tecnologia
 
-*Transformando ideias aleatórias em código, experimentos e novas possibilidades.* 🚀
+**Transformando ideias aleatórias em projetos, aprendizados e novas possibilidades.**
 
 [![GitHub](https://img.shields.io/badge/GitHub-Juanxy-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Juanxy)
 [![YouTube](https://img.shields.io/badge/YouTube-%40Starjuanxy-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@Starjuanxy)
@@ -15,31 +15,61 @@
 
 ---
 
-### 🧑‍💻 Sobre mim
-Formado na primeira turma de **Desenvolvimento de Sistemas do IFAL — Campus Marechal Deodoro**, sou movido pela curiosidade de entender como tudo funciona por trás da tela — do código à infraestrutura.
+## 🧑‍💻 Sobre mim & Minha jornada
 
-Acredito no aprendizado contínuo: testar, errar, corrigir e evoluir a cada projeto.
+Meu nome é **Juan**, mas na internet sou conhecido como **Juanxy**. Sou apaixonado por tecnologia, computadores e por entender como tudo funciona por trás da tela — tanto na escrita de código quanto na infraestrutura que sustenta os sistemas.
 
-* 🎓 **Próximo passo:** Ingressar na faculdade para aprofundar meus conhecimentos em software e segurança.
-* 💡 **Por aqui você encontra:** Projetos pessoais, aplicações web, experimentos criativos, estudos e testes em segurança da informação.
-* 🎥 **Além do código:** Produzo vídeos e lives como **StarJuanxy**, compartilhando jogos, ideias e minha jornada na tecnologia.
+Fui estudante da **primeira turma de Desenvolvimento de Sistemas (D.S.) do IFAL — Campus Marechal Deodoro**, uma etapa marcante onde tive a oportunidade de experimentar, errar, corrigir e descobrir novos caminhos dentro da tecnologia.
+
+Não me considero alguém que sabe tudo sobre programação. Pelo contrário: sigo pesquisando e aprendendo todos os dias, acreditando que cada projeto, por menor que seja, traz um aprendizado novo. Agora, busco ingressar na faculdade para aprofundar meus conhecimentos e construir aplicações cada vez mais completas, úteis e seguras.
 
 ---
 
-### 🛠️ Tecnologias & Interesses
+## 💡 O que você vai encontrar por aqui
 
-| Área | Foco |
+Este GitHub é o espaço onde registro minha evolução. Por aqui você encontra desde projetos finalizados até protótipos e testes em andamento:
+
+- 💻 **Aplicações e Sistemas:** Projetos pessoais e desenvolvimentos voltados para web e software.
+- 🧠 **Experimentos:** Ideias que surgem inesperadamente e ganham forma em código.
+- 🔐 **Segurança & Infra:** Estudos e explorações sobre segurança da informação e proteção de dados.
+- 📚 **Estudos & Descobertas:** Códigos, soluções e anotações da minha rotina de aprendizado.
+
+---
+
+## 🛠️ Tecnologias & Interesses
+
+*Esta lista representa áreas com as quais já tive contato ou que estou explorando atualmente:*
+
+| Categoria | Tecnologias e Temas |
 | :--- | :--- |
-| **Desenvolvimento** | Python • HTML • CSS • JavaScript • SQL |
-| **Infra & Segurança** | Redes • Linux & Windows • Servidores • Segurança da Informação |
-| **Criatividade** | Prototipagem de ideias • Criação de conteúdo digital |
+| **💻 Desenvolvimento** | Python • HTML • CSS • JavaScript • SQL • Desenvolvimento de aplicações |
+| **🌐 Infra & Segurança** | Redes de computadores • Linux & Windows • Servidores • Segurança da informação |
+| **🎨 Criatividade** | Projetos pessoais • Experimentos próprios • Criação de conteúdo digital |
+
+---
+
+## 🎯 Próximos objetivos
+
+- 🎓 **Ingressar na faculdade** para aprofundar minha base teórica e prática.
+- 💻 **Desenvolver aplicações mais completas**, seguras e confiáveis.
+- 🌍 **Criar soluções reais** que possam ser úteis para outras pessoas.
+- 🤝 **Compartilhar conhecimento** e aprender com a comunidade dev.
+- 🎥 **Evoluir como criador de conteúdo**, unindo criatividade e tecnologia.
+
+---
+
+## 🎥 Além do código
+
+Fora dos terminais e editores de código, produzo conteúdo sob o nome **StarJuanxy**. No YouTube, Twitch e TikTok, publico vídeos e faço lives sobre jogos, ideias, experiências e momentos da minha rotina — um espaço para exercitar a criatividade e construir uma comunidade em torno do que gosto.
 
 ---
 
 <div align="center">
 
-> *"O Senhor é o meu pastor; nada me faltará." — Salmos 23:1*
+### 💭 *"O Senhor é o meu pastor; nada me faltará." — Salmos 23:1*
 
-Obrigado pela visita! Explore os repositórios e acompanhe a jornada. ✨
+Obrigado por visitar meu perfil! Fique à vontade para explorar os repositórios e acompanhar essa jornada.
+
+**Ainda tenho muito a aprender, muitas ideias para desenvolver e muitos caminhos para explorar.** 🚀
 
 </div>
